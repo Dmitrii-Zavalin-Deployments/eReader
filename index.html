@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="eReader — Autonomous AI Agent and Kokoro-powered PDF-to-voice pipeline for Dmitrii Zavalin’s Aerospace & IT Projects, integrating with Dropbox.">
+    <title>eReader — Agent Personnel Specification</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 32px 16px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #1e293b;
+            line-height: 1.5;
+        }
+        .card {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 22px 28px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e5e9f0;
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+        }
+        .title-group {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        h1 {
+            margin: 0;
+            font-size: 1.75em;
+            line-height: 1.1;
+            color: #0b3d75;
+        }
+        .role-tag {
+            font-size: 0.85em;
+            color: #64748b;
+            font-weight: 500;
+        }
+        .clearance-badge {
+            background: #eef4fb;
+            color: #0b3d75;
+            font-weight: 600;
+            font-size: 0.78em;
+            padding: 5px 10px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88em;
+            background: transparent;
+        }
+        tr {
+            border-bottom: 1px solid #f1f5f9;
+        }
+        tr:last-child {
+            border-bottom: none;
+        }
+        td {
+            padding: 8px 0;
+            vertical-align: top;
+            text-align: left;
+            background: transparent;
+        }
+        td.label {
+            padding-right: 16px;
+            font-weight: 600;
+            color: #475569;
+            white-space: nowrap;
+            width: 155px;
+        }
+        .muted {
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <div class="card-header">
+            <div class="title-group">
+                <h1>eReader</h1>
+                <span class="role-tag">· Agent Personnel Specification</span>
+            </div>
+            <span class="clearance-badge">🔊 Kokoro Voice Pipeline · Dropbox Sync</span>
+        </div>
+
+        <table>
+            <tbody>
+                <tr>
+                    <td class="label">Position Title</td>
+                    <td><strong>Junior Voice &amp; Briefing Assistant (Autonomous AI Agent)</strong></td>
+                </tr>
+                <tr>
+                    <td class="label">Deployment Unit</td>
+                    <td>Dmitrii Zavalin’s Aerospace &amp; IT Projects <span class="muted">(reports to Human &amp; Senior AI Architects)</span></td>
+                </tr>
+                <tr>
+                    <td class="label">Job Duties</td>
+                    <td>Backend PDF-to-voice processor powered by Kokoro; fetches source documents from Dropbox, synthesizes spoken audio for on-the-go briefings and audiobooks, and uploads outputs back to Dropbox</td>
+                </tr>
+                <tr>
+                    <td class="label">Security Level</td>
+                    <td><strong style="color: #0b3d75;">Controlled</strong>: Backend workflow with Dropbox file transfer; processed strictly within configured pipeline boundaries</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>
