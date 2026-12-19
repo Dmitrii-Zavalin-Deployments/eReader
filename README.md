@@ -1,4 +1,4 @@
-# Autonomous Air-Gapped PDF-to-Speech (TTS) Pipeline
+# Autonomous PDF-to-Speech (TTS) Pipeline
 
 ## Overview
 This repository contains a fully autonomous, offline-capable cloud workflow designed to monitor a designated Dropbox folder, securely download PDF documents, merge them, convert the extracted text into high-quality natural speech audio using **Kokoro AI** via local CPU execution, and upload the resulting audio file back to Dropbox.
